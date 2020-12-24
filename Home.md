@@ -3,6 +3,7 @@
 Changes were filtered to the following paths:
 * `gcc/go/Make-lang.in`
 * `gcc/go/config-lang.in`
+* `gcc/go/gccgo.texi`
 * `gcc/go/go-backend.c`
 * `gcc/go/go-c.h`
 * `gcc/go/go-gcc-diagnostics.cc`
@@ -44,6 +45,7 @@ Comparing [`releases/gcc-8.3.0`](https://github.com/gcc-mirror/gcc/releases/tag/
 * [`964f78b7e75a4dd4c5c68cec0858270fbfc1d37b`](https://github.com/gcc-mirror/gcc/commit/964f78b7e75a4dd4c5c68cec0858270fbfc1d37b)
 * [`620e594be58d2f933902a6619fd20aa618070b4b`](https://github.com/gcc-mirror/gcc/commit/620e594be58d2f933902a6619fd20aa618070b4b) **skipped**
 * [`862ec76377acf7a20009d755f45d8480868c3fc8`](https://github.com/gcc-mirror/gcc/commit/862ec76377acf7a20009d755f45d8480868c3fc8)
+* [`3f27508ce4fa615a96f9a2e1bfa3c431879ac6ae`](https://github.com/gcc-mirror/gcc/commit/3f27508ce4fa615a96f9a2e1bfa3c431879ac6ae) **skipped**
 * [`a5544970246db337977bb8b69ab120e9ef209317`](https://github.com/gcc-mirror/gcc/commit/a5544970246db337977bb8b69ab120e9ef209317) **skipped**
 * [`67914693144c02e0be2e6356d9162e775fb4971d`](https://github.com/gcc-mirror/gcc/commit/67914693144c02e0be2e6356d9162e775fb4971d) **skipped**
 * [`eea11d66bcc0a549fa95f71a7a6bfb97a8dbc7e1`](https://github.com/gcc-mirror/gcc/commit/eea11d66bcc0a549fa95f71a7a6bfb97a8dbc7e1)
@@ -71,6 +73,7 @@ Comparing [`releases/gcc-8.3.0`](https://github.com/gcc-mirror/gcc/releases/tag/
 * [`f44526e367a99b8699fbdc31bb9bcc0618dbe072`](https://github.com/gcc-mirror/gcc/commit/f44526e367a99b8699fbdc31bb9bcc0618dbe072)
 * [`aa8901e9bb0399d2c16f988ba2fe46eb0c0c5d13`](https://github.com/gcc-mirror/gcc/commit/aa8901e9bb0399d2c16f988ba2fe46eb0c0c5d13)
 * [`6ed760441a35e308dc434fac1f6a6589668ee928`](https://github.com/gcc-mirror/gcc/commit/6ed760441a35e308dc434fac1f6a6589668ee928) **skipped**
+* [`7e7065b976573cb392d435856a5f9e5a6424a57c`](https://github.com/gcc-mirror/gcc/commit/7e7065b976573cb392d435856a5f9e5a6424a57c) **skipped**
 * [`8d9254fc8aa32619f640efb01cfe87cc6cdc9ce1`](https://github.com/gcc-mirror/gcc/commit/8d9254fc8aa32619f640efb01cfe87cc6cdc9ce1) **skipped**
 * [`5a8ea165926cb0737ab03bc48c18dc5198ab5305`](https://github.com/gcc-mirror/gcc/commit/5a8ea165926cb0737ab03bc48c18dc5198ab5305)
 * [`eef00439e6723e089e74cd374474e0eac0a9f513`](https://github.com/gcc-mirror/gcc/commit/eef00439e6723e089e74cd374474e0eac0a9f513)
