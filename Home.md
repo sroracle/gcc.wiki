@@ -1,6 +1,32 @@
 # gccgo backport to 8.3.0
 
+Changes were filtered to the following paths:
+* `gcc/go/Make-lang.in`
+* `gcc/go/config-lang.in`
+* `gcc/go/go-backend.c`
+* `gcc/go/go-c.h`
+* `gcc/go/go-gcc-diagnostics.cc`
+* `gcc/go/go-gcc.cc`
+* `gcc/go/go-gcc.h`
+* `gcc/go/go-lang.c`
+* `gcc/go/go-linemap.cc`
+* `gcc/go/go-location.h`
+* `gcc/go/go-sha1.cc`
+* `gcc/go/go-system.h`
+* `gcc/go/gospec.c`
+* `gcc/go/lang-specs.h`
+* `gcc/go/lang.opt`
+* `gcc/godump.c`
+* `gcc/testsuite/gcc.misc-tests/godump*`
+* `gcc/testsuite/go.*/`
+* `gcc/testsuite/lib/go*.exp`
+* `gotools/`
+* `libffi/testsuite/libffi.go/`
+
+Then `gcc/go/gofrontend/` and `libgo/` were grafted on top of that.
+
 ## Original commit list
+Comparing [`releases/gcc-8.3.0`](https://github.com/gcc-mirror/gcc/releases/tag/releases%2Fgcc-8.3.0) to `master` ([`168be2b3afddd41d4575ed55439231812bc3e7c9`](https://github.com/gcc-mirror/gcc/commit/168be2b3afddd41d4575ed55439231812bc3e7c9)).
 * [`cceec1556eea9b83f494104ceb70a11ea20cb481`](https://github.com/gcc-mirror/gcc/commit/cceec1556eea9b83f494104ceb70a11ea20cb481)
 * [`2f55f4aa6c403c58480cc9040b1c17238c17a54f`](https://github.com/gcc-mirror/gcc/commit/2f55f4aa6c403c58480cc9040b1c17238c17a54f)
 * [`88f1232807e44dbf4e74bf7976c424c0c0a5c355`](https://github.com/gcc-mirror/gcc/commit/88f1232807e44dbf4e74bf7976c424c0c0a5c355)
@@ -59,8 +85,6 @@
 * [`d326ebc94f3b2b0d962fb9e253564b39106a10da`](https://github.com/gcc-mirror/gcc/commit/d326ebc94f3b2b0d962fb9e253564b39106a10da) **skipped**
 * [`a774a6a2fbeaf7cbcb7a7afe433418f2d740b45b`](https://github.com/gcc-mirror/gcc/commit/a774a6a2fbeaf7cbcb7a7afe433418f2d740b45b) **skipped**
 * [`73cf5da233b4cd0f140dd997270e88de63e27db7`](https://github.com/gcc-mirror/gcc/commit/73cf5da233b4cd0f140dd997270e88de63e27db7)
-
-## New commits on 2020-12-23
 * [`0df5fa66b668795d65cdc45c8a5c8969fd56d1b9`](https://github.com/gcc-mirror/gcc/commit/0df5fa66b668795d65cdc45c8a5c8969fd56d1b9)
 * [`03ea48ff27fd40b04b148f7006a02513a887ad0d`](https://github.com/gcc-mirror/gcc/commit/03ea48ff27fd40b04b148f7006a02513a887ad0d)
 * [`30b76d90596178c3a71910104326c12a4a2ac25f`](https://github.com/gcc-mirror/gcc/commit/30b76d90596178c3a71910104326c12a4a2ac25f)
