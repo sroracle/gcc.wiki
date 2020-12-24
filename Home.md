@@ -91,3 +91,15 @@ Comparing [`releases/gcc-8.3.0`](https://github.com/gcc-mirror/gcc/releases/tag/
 * [`0df5fa66b668795d65cdc45c8a5c8969fd56d1b9`](https://github.com/gcc-mirror/gcc/commit/0df5fa66b668795d65cdc45c8a5c8969fd56d1b9)
 * [`03ea48ff27fd40b04b148f7006a02513a887ad0d`](https://github.com/gcc-mirror/gcc/commit/03ea48ff27fd40b04b148f7006a02513a887ad0d)
 * [`30b76d90596178c3a71910104326c12a4a2ac25f`](https://github.com/gcc-mirror/gcc/commit/30b76d90596178c3a71910104326c12a4a2ac25f)
+
+## Results
+
+[Final commit list](https://github.com/sroracle/gcc/compare/releases%2Fgcc-8.3.0...gccgo-backport). This includes the following fixup commits:
+
+* [`f7eb59de2d51be6bee673dd62b18ea393da8ee2b`](https://github.com/sroracle/gcc/commit/f7eb59de2d51be6bee673dd62b18ea393da8ee2b)
+* [`582d254928c153553eb81303eefb1e5316d7355a`](https://github.com/sroracle/gcc/commit/582d254928c153553eb81303eefb1e5316d7355a)
+* [`a60808cb90e515fc228400a9e3d3377a17b0fa09`](https://github.com/sroracle/gcc/commit/a60808cb90e515fc228400a9e3d3377a17b0fa09)
+
+`gcc/go/gofrontend/` and `libgo/` were updated in the following commits:
+
+* [`0ce47c59468350c201d05c8997c81d2ce046a500`](https://github.com/sroracle/gcc/commit/0ce47c59468350c201d05c8997c81d2ce046a500)
