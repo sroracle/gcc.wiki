@@ -103,3 +103,5 @@ Comparing [`releases/gcc-8.3.0`](https://github.com/gcc-mirror/gcc/releases/tag/
 `gcc/go/gofrontend/` and `libgo/` were updated in the following commits:
 
 * [`0ce47c59468350c201d05c8997c81d2ce046a500`](https://github.com/sroracle/gcc/commit/0ce47c59468350c201d05c8997c81d2ce046a500)
+
+[Compare the latest pull with gcc trunk.](https://github.com/sroracle/gcc/compare/master...gcc-mirror:master)
